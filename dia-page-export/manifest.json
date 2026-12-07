@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Экспорт страниц для Dia",
+  "version": "1.0.2",
+  "description": "Сохраняет текст выбранных вкладок локально в Markdown.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "tabGroups"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  },
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}

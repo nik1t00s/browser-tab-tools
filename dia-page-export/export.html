@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Экспорт страниц</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="export.js"></script>
+  <script defer src="review-format.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Экспорт страниц</h1>
+    <p>Выбери вкладки из текущего окна. Текст сохранится в локальный Markdown-файл.</p>
+    <fieldset id="controls" disabled>
+      <legend>Вкладки</legend>
+      <div class="bar">
+        <label>Фильтр <input type="search" id="search" placeholder="Название, адрес или категория"></label>
+        <button id="select" type="button">Выбрать видимые</button>
+        <button id="clear" type="button">Снять выбор</button>
+      </div>
+      <div class="bar">
+        <label>Категория <input id="category" maxlength="80" placeholder="Например, DevOps"></label>
+        <button id="assign" type="button">Применить к выбранным</button>
+      </div>
+      <p id="count"></p>
+      <div id="list"></div>
+      <button id="save" type="button">Выгрузить выбранные</button>
+    </fieldset>
+    <p id="status" role="status">Читаю список вкладок…</p>
+  <section aria-labelledby="review-heading">
+    <h2 id="review-heading">Закрытие вкладок по списку</h2>
+    <p id="review-source"></p>
+    <label for="review-file">Загрузить список ссылок или таблицу оценок</label>
+    <input type="file" id="review-file" accept=".md,.txt,text/markdown,text/plain">
+    <div class="actions">
+      <button id="review-clear" type="button">Очистить список</button>
+      <button id="scan" disabled>Обновить список вкладок</button>
+      <button id="close-rejected" disabled>Закрыть вкладки «❌ НЕТ»</button>
+    </div>
+    <p id="review-status" role="status">В TXT укажите только ссылки на вкладки для закрытия. В таблице закрываются строки с решением «НЕТ».</p>
+    <div id="review-lists"></div>
+  </section>
+  </main>
+</body>
+</html>
