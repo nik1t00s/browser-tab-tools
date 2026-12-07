@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Opera → Floorp · экспорт вкладок",
+  "version": "1.0.0",
+  "description": "Сохраняет открытые веб-вкладки Opera по пространствам в локальный HTML-файл.",
+  "permissions": ["tabs"],
+  "action": {
+    "default_title": "Экспорт вкладок для Floorp",
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; connect-src 'none'; object-src 'none'; style-src 'self'"
+  }
+}

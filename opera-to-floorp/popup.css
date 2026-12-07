@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+body { box-sizing: border-box; width: 360px; margin: 0; padding: 16px; font: 14px/1.45 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 17px; }
+ul { max-height: 220px; overflow: auto; overflow-wrap: anywhere; padding-left: 22px; }
+button { font: inherit; padding: 6px 12px; }
