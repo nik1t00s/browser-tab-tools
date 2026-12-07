@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f5f7; color: #18212c; font: 16px/1.55 Inter, system-ui, sans-serif; }
+main { max-width: 680px; margin: 9vh auto; background: #fff; border-radius: 16px; padding: clamp(20px, 5vw, 42px); }
+h1 { margin: 0 0 12px; line-height: 1.18; }
+label { display: flex; align-items: baseline; gap: 8px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 12px; }
+button { padding: 9px 15px; border: 1px solid #a3afbd; border-radius: 8px; font: inherit; background: #fff; color: inherit; }
+#start { background: #243b55; color: #fff; border-color: transparent; }
+button:enabled { cursor: pointer; }
+button:disabled { opacity: .55; }
+progress { width: 100%; accent-color: #243b55; }
+#status { margin-bottom: 0; }
+@media (max-width: 720px) { main { margin: 16px; } }
+
+section { margin-top: 32px; padding-top: 16px; border-top: 1px solid #d7dee6; }
+details { margin-top: 12px; }
+summary { cursor: pointer; }
+li { margin: 5px 0; }

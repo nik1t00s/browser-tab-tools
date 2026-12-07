@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Выгрузка вакансий HH</title>
+  <link rel="stylesheet" href="export.css">
+  <script defer src="export.js"></script>
+  <script defer src="review-format.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Выгрузка вакансий HH</h1>
+    <p>Соберите открытые карточки hh.ru из всех окон и рабочих пространств Opera в один TXT. Повторяющиеся ссылки объединяются по номеру вакансии.</p>
+    <label><input type="checkbox" id="restore" checked> Загружать вкладки HH, выгруженные браузером из памяти</label>
+    <div class="actions">
+      <button id="start">Собрать вакансии</button>
+      <button id="save" disabled>Скачать TXT</button>
+      <button id="clear">Очистить</button>
+    </div>
+    <progress id="progress" value="0" max="1" hidden></progress>
+    <p id="status" role="status"></p>
+    <ul id="errors" hidden></ul>
+  <section aria-labelledby="review-heading">
+    <h2 id="review-heading">Закрытие вкладок по списку</h2>
+    <p id="review-source"></p>
+    <label for="review-file">Загрузить список ссылок или таблицу оценок</label>
+    <input type="file" id="review-file" accept=".md,.txt,text/markdown,text/plain">
+    <div class="actions">
+      <button id="scan" disabled>Обновить список вкладок</button>
+      <button id="close-rejected" disabled>Закрыть вкладки «❌ НЕТ»</button>
+    </div>
+    <p id="review-status" role="status">В TXT укажите только ссылки на вкладки для закрытия. В таблице закрываются строки с решением «НЕТ».</p>
+    <div id="review-lists"></div>
+  </section>
+  </main>
+</body>
+</html>
